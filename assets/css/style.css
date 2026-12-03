@@ -403,3 +403,8 @@ strong { font-weight: 700; }
   body { padding-bottom: calc(4.6rem + env(safe-area-inset-bottom)); }
   .cookies { bottom: calc(5.2rem + env(safe-area-inset-bottom)); }
 }
+
+/* Botón de llamada del menú móvil (mismo tono menta que la barra inferior) */
+.menu-movil .boton { margin-top: 0.6rem; border-bottom: 2px solid transparent; }
+.menu-movil .boton--llamar { background: #cfe0d6; color: var(--verde-osc); border-color: #cfe0d6; }
+.menu-movil .boton--llamar:hover, .menu-movil .boton--llamar:focus-visible { background: #b9d1c3; border-color: #b9d1c3; color: var(--verde-osc); }
