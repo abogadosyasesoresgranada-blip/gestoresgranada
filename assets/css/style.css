@@ -49,7 +49,7 @@ body {
   margin: 0;
   font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
   font-size: 1.0625rem;
-  line-height: 1.65;
+  line-height: 1.85;
   color: var(--tinta);
   background: var(--papel);
   -webkit-font-smoothing: antialiased;
@@ -63,14 +63,14 @@ h1, h2, h3 { font-weight: 700; line-height: 1.2; color: var(--tinta); margin: 0 
 h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); letter-spacing: -0.015em; }
 h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -0.01em; }
 h3 { font-size: 1.15rem; }
-p { margin: 0 0 1em; }
-ul { margin: 0 0 1.25em; padding-left: 1.2em; }
-li { margin-bottom: 0.45em; }
+p { margin: 0 0 1.9em; }
+ul { margin: 0 0 1.9em; padding-left: 1.2em; }
+li { margin-bottom: 0.85em; }
 li::marker { color: var(--verde); }
 strong { font-weight: 700; }
 
 .contenedor { max-width: var(--ancho); margin: 0 auto; padding: 0 1.25rem; }
-.texto { max-width: 70ch; }
+.texto { max-width: 66ch; }
 
 /* ---------- Accesibilidad: saltar al contenido ---------- */
 .salto {
@@ -121,7 +121,7 @@ strong { font-weight: 700; }
 .menu-movil a { padding: 0.75rem 0.5rem; font-size: 1.15rem; text-decoration: none; color: var(--tinta); border-bottom: 1px solid var(--linea); }
 .menu-movil__cerrar { align-self: flex-end; background: none; border: none; font-size: 1.6rem; cursor: pointer; color: var(--tinta); padding: 0.25rem 0.5rem; }
 
-@media (max-width: 920px) {
+@media (max-width: 1000px) {
   .nav { display: none; }
   .hamburguesa { display: block; }
 }
@@ -158,10 +158,13 @@ strong { font-weight: 700; }
 .ficha span { display: block; font-size: 0.82rem; color: var(--gris); line-height: 1.3; margin-top: 0.15rem; }
 
 /* ---------- Secciones ---------- */
-.seccion { padding: 3.2rem 0; }
+.seccion { padding: 4.6rem 0; }
+@media (max-width: 720px) { .seccion { padding: 3.4rem 0; } }
 .seccion--panel { background: var(--verde-suave); border-block: 1px solid var(--linea); }
-.seccion__cabeza { max-width: 62ch; margin-bottom: 1.8rem; }
+.seccion__cabeza { max-width: 62ch; margin-bottom: 2.6rem; }
 .seccion__cabeza p { color: var(--gris); }
+.seccion__cabeza > :last-child,
+.seccion .contenedor > :last-child { margin-bottom: 0; }
 
 /* Tarjetas de servicio */
 .servicios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
@@ -192,19 +195,20 @@ strong { font-weight: 700; }
 /* Listas de trámites en landings */
 .tramites { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
 @media (max-width: 720px) { .tramites { grid-template-columns: 1fr; } }
+.tramites li { margin-bottom: 1.5em; }
 
 /* FAQ */
-.faq details { border: 1px solid var(--linea); border-radius: var(--radio); background: var(--blanco); margin-bottom: 0.7rem; }
+.faq details { border: 1px solid var(--linea); border-radius: var(--radio); background: var(--blanco); margin-bottom: 0.9rem; }
 .faq summary { cursor: pointer; font-weight: 700; padding: 0.9rem 1.1rem; list-style-position: inside; }
 .faq summary:hover { color: var(--verde); }
 .faq details[open] summary { border-bottom: 1px solid var(--linea); }
-.faq .faq__cuerpo { padding: 0.9rem 1.1rem; }
+.faq .faq__cuerpo { padding: 1.1rem 1.3rem; }
 .faq .faq__cuerpo p:last-child { margin-bottom: 0; }
 
 /* Aviso de especialización */
 .solo-autonomos {
   border-left: 4px solid var(--ambar); background: var(--blanco);
-  padding: 1rem 1.2rem; border-radius: 0 var(--radio) var(--radio) 0;
+  padding: 1.6rem 1.8rem; border-radius: 0 var(--radio) var(--radio) 0;
   max-width: 70ch;
 }
 .solo-autonomos p:last-child { margin-bottom: 0; }
@@ -362,3 +366,40 @@ strong { font-weight: 700; }
 .tabla-legal th, .tabla-legal td { border: 1px solid var(--linea); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
 .tabla-legal th { background: var(--verde-suave); }
 .legal__fecha { color: var(--gris); font-size: 0.9rem; }
+
+/* ---------- Cabecera: botón de llamada junto a WhatsApp (escritorio) ---------- */
+.nav .boton { padding: 0.6rem 1rem; font-size: 0.95rem; }
+.nav .boton + .boton { margin-left: -0.6rem; }
+.nav .boton--tel { background: transparent; color: var(--blanco); border-color: rgba(255, 255, 255, 0.55); }
+.nav .boton--tel:hover { color: var(--blanco); background: rgba(255, 255, 255, 0.12); border-color: var(--blanco); }
+.boton--tel svg { flex: none; }
+@media (max-width: 1120px) { .nav { gap: 1.1rem; } }
+
+/* ---------- Barra fija de contacto en móvil: llamar, WhatsApp y email ---------- */
+.barra-movil { display: none; }
+@media (max-width: 1000px) {
+  .barra-movil {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem;
+    padding: 0.5rem 0.6rem calc(0.5rem + env(safe-area-inset-bottom));
+    background: var(--verde-osc); border-top: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 -4px 16px rgba(20, 45, 38, 0.18);
+  }
+  .barra-movil__btn {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.2rem;
+    min-height: 3.4rem; padding: 0.4rem 0.25rem; border-radius: var(--radio);
+    background: rgba(255, 255, 255, 0.1); color: var(--blanco);
+    font-size: 0.8rem; font-weight: 700; line-height: 1.1; text-decoration: none;
+  }
+  .barra-movil__btn:hover, .barra-movil__btn:focus-visible { background: rgba(255, 255, 255, 0.2); color: var(--blanco); }
+  .barra-movil__btn--wa { background: var(--wa); }
+  .barra-movil__btn--wa:hover, .barra-movil__btn--wa:focus-visible { background: #178a42; }
+  .barra-movil__btn--tel { background: #cfe0d6; color: var(--verde-osc); }
+  .barra-movil__btn--tel:hover, .barra-movil__btn--tel:focus-visible { background: #b9d1c3; color: var(--verde-osc); }
+  .barra-movil__btn--email { background: var(--ambar); }
+  .barra-movil__btn--email:hover, .barra-movil__btn--email:focus-visible { background: #7d570c; }
+  .barra-movil :focus-visible { outline-color: var(--blanco); }
+  /* Que la barra no tape el final de la página ni el aviso de cookies */
+  body { padding-bottom: calc(4.6rem + env(safe-area-inset-bottom)); }
+  .cookies { bottom: calc(5.2rem + env(safe-area-inset-bottom)); }
+}

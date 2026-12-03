@@ -188,3 +188,4 @@ for u in / /asesoria-fiscal-granada.html /asesoria-contable-granada.html /asesor
 | 2026-11-12 | Creado `context.md` con el análisis inicial del proyecto. |
 | 2026-11-12 | Añadida la infraestructura (VPS, Nginx, `deploy-gestores`), el procedimiento de trabajo y la verificación de la web publicada. |
 | 2026-12-03 | Dominio canónico cambiado a `https://gestoresgranada.com` (sin `www`): canonical, OG, JSON-LD, sitemap (lastmod), robots, llms.txt y regla de host de `.htaccess`. DNS pasado a IONOS apuntando al VPS de Hostinger. Pendiente: SSL Let's Encrypt y redirección `www` → sin `www` en HestiaCP/Nginx. |
+| 2026-12-03 | Más espaciado entre párrafos, listas y secciones (CSS `v=1.2`). Home: redacción revisada y sección de localidades reorganizada. Botón de llamada en la cabecera (escritorio, nav visible desde 1001 px) y barra fija inferior en móvil/tablet (≤1000 px) con Llamar, WhatsApp y Email en las 8 páginas. |
