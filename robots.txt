@@ -43,4 +43,4 @@ Disallow: /
 # ==========================================
 # SITEMAP
 # ==========================================
-Sitemap: https://www.gestoresgranada.com/sitemap.xml
+Sitemap: https://gestoresgranada.com/sitemap.xml

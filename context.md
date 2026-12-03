@@ -9,7 +9,7 @@ Documento de contexto para futuros cambios en el sitio. Leer antes de editar.
 
 Web estática de **Felisa Herrera Talavera**, asesoría y gestoría **solo para autónomos** (personas físicas) y la gestión laboral de sus trabajadores, en el **Zaidín (Granada, CP 18007)**.
 
-- Dominio canónico: **https://www.gestoresgranada.com/** (siempre `www` + `https`).
+- Dominio canónico: **https://gestoresgranada.com/** (siempre **sin `www`** + `https`; desde el 2026-12-03, antes era con `www`). `www.gestoresgranada.com` debe redirigir con 301 a la versión sin `www`.
 - Sustituye (sep-2026) a una web Joomla anterior de un despacho de abogados. Las URLs antiguas se redirigen o devuelven 410 (ver `.htaccess`).
 - Objetivo principal: SEO local + visibilidad en respuestas de IA (llms.txt, JSON-LD muy completo, robots abierto a IA que cita).
 
@@ -32,7 +32,9 @@ Web estática de **Felisa Herrera Talavera**, asesoría y gestoría **solo para 
 
 ## 2. Stack y estructura
 
-HTML + CSS + JS vanilla. **Sin build, sin npm, sin plantillas.** Se despliega subiendo los archivos tal cual a un hosting Apache (usa `.htaccess`, mod_rewrite, mod_headers, brotli/deflate, detrás de proxy con `X-Forwarded-Proto`).
+HTML + CSS + JS vanilla. **Sin build, sin npm, sin plantillas.** No instalar Node/npm ni dependencias salvo autorización expresa.
+
+Producción: **VPS Hostinger con Nginx** (ver §9). **Nginx no procesa `.htaccess`**: el archivo se conserva en el repo como referencia de las reglas, pero el despliegue lo excluye. Cualquier cambio de reglas de servidor (redirecciones, cabeceras, caché) lo tiene que aplicar el administrador en Nginx.
 
 ```
 /
@@ -103,17 +105,17 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 
 ## 6. SEO / técnico
 
-- **`.htaccess`** (orden importa):
+- **Reglas de servidor** — documentadas en `.htaccess`, pero en producción las aplica **Nginx** (comprobado el 2026-11-12, cuando el canónico era con `www`: sin `www` → `www` 301, http → https 301, `/es/fiscal` 301, `/es/*` 410, `/index.php` 301, HSTS/nosniff/X-Frame/Referrer-Policy presentes, HTML `no-cache`). **Diferencia detectada:** `/index.html` responde 200 en vez de 301 a `/` (contenido duplicado leve; el canonical lo mitiga). Corregirlo requiere al administrador. Detalle de `.htaccess` (el orden importa):
   0. Migración Joomla → estático: `/index.php` → `/`; `/es/`, `/es/fiscal`, `/es/laboral` → 301 a sus equivalentes; resto de `/es/*` → **410 Gone**. *Mantener de forma permanente.*
   1. `/index.html` → `/`.
-  2. Host sin `www` → `www` (regla separada de la de HTTPS por el proxy).
+  2. Host con `www` → sin `www` (regla separada de la de HTTPS por el proxy). Invertida el 2026-12-03.
   3. `http` → `https` (comprueba `HTTPS` y `X-Forwarded-Proto`).
   - Cabeceras de seguridad (HSTS, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy), compresión, caché (HTML `no-cache`; estáticos 1 año / 6 meses `immutable`).
 - **`sitemap.xml`**: 5 URLs indexables. Actualizar `<lastmod>` cuando cambie el contenido de una página. Las legales NO van en el sitemap.
 - **`robots.txt`**: permite todo; bloquea Bytespider, Diffbot, Omgili(bot), ImagesiftBot, Timpibot, cohere-training-data-crawler. CCBot permitido a propósito.
 - **`llms.txt`**: resumen verificado para IA. Actualizar si cambian servicios, datos o páginas.
 - Imágenes de contenido en `.webp` con nombres descriptivos con keyword (`asesoria-...-granada-....webp`).
-- Canonical, OG y JSON-LD siempre con URL absoluta `https://www.gestoresgranada.com/...`.
+- Canonical, OG y JSON-LD siempre con URL absoluta `https://gestoresgranada.com/...` (sin `www`).
 - Enlaces internos con rutas absolutas desde raíz (`/contacto.html`, `/assets/...`).
 
 ---
@@ -145,9 +147,37 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 
 - Repo: `origin` → `github.com/abogadosyasesoresgranada-blip/gestoresgranada` · rama única **`main`**.
 - Historial: `65c4e3e primer commit` (estado inicial del sitio).
-- **Flujo acordado:** Claude puede preparar commits y hacer `git push origin main`, **siempre pidiendo confirmación antes** de cada commit y de cada push.
+- **Flujo acordado:** Claude puede preparar commits y hacer `git push origin main`, **siempre pidiendo confirmación antes** de cada commit, de cada push y de cada despliegue.
 - Mensajes de commit en español, descriptivos (qué y por qué).
-- El despliegue al hosting no está automatizado desde el repo (subida manual de archivos), salvo que se indique lo contrario.
+
+### Servidor de producción
+- Hostinger VPS · Ubuntu 24.04 · HestiaCP 1.10.6 · Nginx · IP `2.24.57.116`.
+- SSH: `ssh abogados-vps` (usuario `abogados`, clave ya configurada, sin root ni sudo).
+- Repo en el VPS: `/home/abogados/repositories/gestoresgranada`
+- Web pública: `/home/abogados/web/gestoresgranada.com/public_html`
+- Copias de seguridad: `/home/abogados/deploy/backups-gestores/<fecha>` (**no borrar nunca**).
+- El mismo VPS aloja **abogadosyasesoresgranada.es** (`deploy-abogados`, repo `pagina-web`). **No tocarlo** al trabajar en este proyecto.
+
+### Despliegue: `ssh abogados-vps "deploy-gestores"`
+Script `/usr/local/bin/deploy-gestores`:
+1. Aborta si el repo del VPS tiene cambios locales.
+2. `git pull --ff-only origin main` (por eso hay que hacer **push antes** de desplegar).
+3. Comprueba que existe `index.html`.
+4. Hace una copia de seguridad de `public_html` con rsync.
+5. `rsync --delete` del repo a `public_html`, **excluyendo** `.git/`, `.github/`, `.htaccess`, todo `.*`, `*.md`, `pdf/` y `*.sh`.
+   → `context.md` **no** se publica (comprobado: 404). Un archivo borrado del repo **se borra** de la web.
+
+### Procedimiento por cada cambio
+1. Inspeccionar → 2. editar en local → 3. revisar HTML/CSS/JS, rutas e imágenes → 4. commit (con confirmación) → 5. `git push origin main` (con confirmación) → 6. `ssh abogados-vps "deploy-gestores"` (con confirmación) → 7. verificar por HTTPS (códigos HTTP, contenido, recursos y JS) → 8. informar: proyecto, cambios, commit, resultado del despliegue, comprobaciones y pendientes.
+- Si el despliegue falla: parar, leer el error e informar. No reintentar a la fuerza ni tocar permisos o archivos del servidor.
+- Prohibido: root/sudo, tocar HestiaCP/Nginx/SSH/firewall/DNS/SSL, cambiar permisos o propietarios, instalar paquetes, borrar backups y tocar otros proyectos.
+- Cambios estructurales, de seguridad, de SEO (URLs, títulos, canonical, sitemap) o de textos legales → **autorización previa**.
+
+### Verificación rápida tras desplegar
+```bash
+for u in / /asesoria-fiscal-granada.html /asesoria-contable-granada.html /asesoria-laboral-granada.html /contacto.html /assets/css/style.css /assets/js/main.js /sitemap.xml /robots.txt; do
+  curl -s -o /dev/null -w "%{http_code} $u\n" "https://gestoresgranada.com$u"; done
+```
 
 ---
 
@@ -156,3 +186,5 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 | Fecha | Cambio |
 |---|---|
 | 2026-11-12 | Creado `context.md` con el análisis inicial del proyecto. |
+| 2026-11-12 | Añadida la infraestructura (VPS, Nginx, `deploy-gestores`), el procedimiento de trabajo y la verificación de la web publicada. |
+| 2026-12-03 | Dominio canónico cambiado a `https://gestoresgranada.com` (sin `www`): canonical, OG, JSON-LD, sitemap (lastmod), robots, llms.txt y regla de host de `.htaccess`. DNS pasado a IONOS apuntando al VPS de Hostinger. Pendiente: SSL Let's Encrypt y redirección `www` → sin `www` en HestiaCP/Nginx. |
