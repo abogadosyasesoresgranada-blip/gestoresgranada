@@ -8,8 +8,8 @@ RewriteEngine On
 RewriteRule ^index\.php$ https://gestoresgranada.com/? [R=301,L]
 # b) Páginas con equivalente nuevo (mismo servicio, ahora de Felisa): 301
 RewriteRule ^es/?$                 https://gestoresgranada.com/                              [R=301,L]
-RewriteRule ^es/fiscal/?$          https://gestoresgranada.com/asesoria-fiscal-granada.html  [R=301,L]
-RewriteRule ^es/laboral/?$         https://gestoresgranada.com/asesoria-laboral-granada.html [R=301,L]
+RewriteRule ^es/fiscal/?$          https://gestoresgranada.com/asesoria-fiscal-granada  [R=301,L]
+RewriteRule ^es/laboral/?$         https://gestoresgranada.com/asesoria-laboral-granada [R=301,L]
 # c) Contenido del antiguo despacho (sobre nosotros, herencias, contratos,
 #    alquileres, registro, Junta de Andalucía) y blog: 410 Gone.
 #    No tiene equivalente en esta web y no debe trasladar señales del

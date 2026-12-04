@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", function () {
     aviso.setAttribute("role", "dialog");
     aviso.setAttribute("aria-label", "Aviso de cookies");
     aviso.innerHTML =
-      '<p class="cookies__texto">Usamos <strong>cookies de analítica de Google Analytics</strong> para saber cuántas personas visitan la web y qué páginas consultan. Solo se activan si las aceptas. <a href="/politica-cookies.html">Más información</a></p>' +
+      '<p class="cookies__texto">Usamos <strong>cookies de analítica de Google Analytics</strong> para saber cuántas personas visitan la web y qué páginas consultan. Solo se activan si las aceptas. <a href="/politica-cookies">Más información</a></p>' +
       '<div class="cookies__botones">' +
       '<button type="button" class="cookies__boton" data-cookies="no">Rechazar</button>' +
       '<button type="button" class="cookies__boton" data-cookies="si">Aceptar</button>' +

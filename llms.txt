@@ -39,7 +39,7 @@ Este archivo resume información verificada del sitio gestoresgranada.com para f
 **Páginas principales**
 
 - [Inicio](https://gestoresgranada.com/): gestoría y asesoría de autónomos en el Zaidín (Granada).
-- [Asesoría fiscal](https://gestoresgranada.com/asesoria-fiscal-granada.html): IVA, IRPF, retenciones y declaración de la Renta de autónomos.
-- [Asesoría contable](https://gestoresgranada.com/asesoria-contable-granada.html): libros registro y gastos deducibles de autónomos.
-- [Asesoría laboral](https://gestoresgranada.com/asesoria-laboral-granada.html): RETA, nóminas y seguros sociales de los trabajadores del autónomo.
-- [Contacto y cómo llegar](https://gestoresgranada.com/contacto.html): dirección, teléfono, WhatsApp y horario.
+- [Asesoría fiscal](https://gestoresgranada.com/asesoria-fiscal-granada): IVA, IRPF, retenciones y declaración de la Renta de autónomos.
+- [Asesoría contable](https://gestoresgranada.com/asesoria-contable-granada): libros registro y gastos deducibles de autónomos.
+- [Asesoría laboral](https://gestoresgranada.com/asesoria-laboral-granada): RETA, nóminas y seguros sociales de los trabajadores del autónomo.
+- [Contacto y cómo llegar](https://gestoresgranada.com/contacto): dirección, teléfono, WhatsApp y horario.

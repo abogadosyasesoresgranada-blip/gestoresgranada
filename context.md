@@ -115,8 +115,8 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 - **`robots.txt`**: permite todo; bloquea Bytespider, Diffbot, Omgili(bot), ImagesiftBot, Timpibot, cohere-training-data-crawler. CCBot permitido a propósito.
 - **`llms.txt`**: resumen verificado para IA. Actualizar si cambian servicios, datos o páginas.
 - Imágenes de contenido en `.webp` con nombres descriptivos con keyword (`asesoria-...-granada-....webp`).
-- Canonical, OG y JSON-LD siempre con URL absoluta `https://gestoresgranada.com/...` (sin `www`).
-- Enlaces internos con rutas absolutas desde raíz (`/contacto.html`, `/assets/...`).
+- Canonical, OG y JSON-LD siempre con URL absoluta `https://gestoresgranada.com/...` (sin `www` y **sin `.html`**, p. ej. `https://gestoresgranada.com/contacto`).
+- Enlaces internos con rutas absolutas desde raíz y **sin `.html`** (`/contacto`, `/asesoria-fiscal-granada`, `/assets/...`). Los archivos siguen llamándose `*.html`: Nginx sirve `/contacto` con `contacto.html` (regla `nginx.ssl.conf_sin_html`).
 
 ---
 
@@ -152,6 +152,10 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 
 ### Servidor de producción
 - Hostinger VPS · Ubuntu 24.04 · HestiaCP 1.10.6 · Nginx · IP `2.24.57.116`.
+- DNS: dominio registrado en **IONOS** (servidores de nombres de IONOS); `@` y `www` → `2.24.57.116`. MX y SPF del correo también en IONOS.
+- SSL: Let's Encrypt para `gestoresgranada.com` y `www` (renovación automática de HestiaCP). `www` → sin `www` con 301 (`nginx.conf_redirect`).
+- URLs sin `.html`: `nginx.ssl.conf_sin_html` (añadido por el administrador) sirve `/pagina` con `pagina.html`. **Pendiente:** 301 de `/pagina.html` → `/pagina` (debe comprobar `$request_uri`, no `$uri`, para no entrar en bucle con la regla anterior).
+- **Pendiente del administrador:** redirecciones de la web Joomla (`/es/fiscal`, `/es/laboral`, `/es/`, `/index.php` → 301; resto de `/es/*` → 410), `/index.html` → `/` y cabeceras de seguridad (HSTS, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy).
 - SSH: `ssh abogados-vps` (usuario `abogados`, clave ya configurada, sin root ni sudo).
 - Repo en el VPS: `/home/abogados/repositories/gestoresgranada`
 - Web pública: `/home/abogados/web/gestoresgranada.com/public_html`
@@ -175,7 +179,7 @@ Script `/usr/local/bin/deploy-gestores`:
 
 ### Verificación rápida tras desplegar
 ```bash
-for u in / /asesoria-fiscal-granada.html /asesoria-contable-granada.html /asesoria-laboral-granada.html /contacto.html /assets/css/style.css /assets/js/main.js /sitemap.xml /robots.txt; do
+for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral-granada /contacto /assets/css/style.css /assets/js/main.js /sitemap.xml /robots.txt; do
   curl -s -o /dev/null -w "%{http_code} $u\n" "https://gestoresgranada.com$u"; done
 ```
 
@@ -189,3 +193,4 @@ for u in / /asesoria-fiscal-granada.html /asesoria-contable-granada.html /asesor
 | 2026-11-12 | Añadida la infraestructura (VPS, Nginx, `deploy-gestores`), el procedimiento de trabajo y la verificación de la web publicada. |
 | 2026-12-03 | Dominio canónico cambiado a `https://gestoresgranada.com` (sin `www`): canonical, OG, JSON-LD, sitemap (lastmod), robots, llms.txt y regla de host de `.htaccess`. DNS pasado a IONOS apuntando al VPS de Hostinger. Pendiente: SSL Let's Encrypt y redirección `www` → sin `www` en HestiaCP/Nginx. |
 | 2026-12-03 | Más espaciado entre párrafos, listas y secciones (CSS `v=1.2`). Home: redacción revisada y sección de localidades reorganizada. Botón de llamada en la cabecera (escritorio, nav visible desde 1001 px) y barra fija inferior en móvil/tablet (≤1000 px) con Llamar, WhatsApp y Email en las 8 páginas. |
+| 2026-12-04 | SSL activo (Let's Encrypt, con `www`), `www` → sin `www`. URLs sin `.html` en canonical, OG, JSON-LD, sitemap, llms.txt, enlaces internos y JS (`main.js?v=1.2`); el servidor ya sirve `/pagina`. Bloque AccountingService unificado en las 8 páginas. |
