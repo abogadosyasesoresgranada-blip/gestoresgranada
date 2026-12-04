@@ -370,6 +370,7 @@ strong { font-weight: 700; }
 /* ---------- Cabecera: botón de llamada junto a WhatsApp (escritorio) ---------- */
 .nav .boton { padding: 0.6rem 1rem; font-size: 0.95rem; }
 .nav .boton + .boton { margin-left: -0.6rem; }
+.nav .boton--wa, .nav .boton--wa:hover { color: var(--blanco); }
 .nav .boton--tel { background: transparent; color: var(--blanco); border-color: rgba(255, 255, 255, 0.55); }
 .nav .boton--tel:hover { color: var(--blanco); background: rgba(255, 255, 255, 0.12); border-color: var(--blanco); }
 .boton--tel svg { flex: none; }
