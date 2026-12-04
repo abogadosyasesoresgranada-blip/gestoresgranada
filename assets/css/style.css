@@ -32,7 +32,7 @@
   --blanco: #ffffff;
   --linea: #d9e1da;
   --ambar: #96690f;
-  --wa: #1da851;
+  --wa: #167f3d;
   --radio: 10px;
   --sombra: 0 1px 3px rgba(20, 45, 38, 0.10);
   --ancho: 1080px;
@@ -136,7 +136,7 @@ strong { font-weight: 700; }
 .boton--verde { background: var(--verde); color: var(--blanco); }
 .boton--verde:hover { background: var(--verde-osc); color: var(--blanco); }
 .boton--wa { background: var(--wa); color: var(--blanco); }
-.boton--wa:hover { background: #178a42; color: var(--blanco); }
+.boton--wa:hover { background: #11662f; color: var(--blanco); }
 .boton--borde { background: var(--blanco); color: var(--verde); border-color: var(--verde); }
 .boton--borde:hover { background: var(--verde-suave); }
 .botonera { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.4rem 0 0.5rem; }
@@ -393,7 +393,7 @@ strong { font-weight: 700; }
   }
   .barra-movil__btn:hover, .barra-movil__btn:focus-visible { background: rgba(255, 255, 255, 0.2); color: var(--blanco); }
   .barra-movil__btn--wa { background: var(--wa); }
-  .barra-movil__btn--wa:hover, .barra-movil__btn--wa:focus-visible { background: #178a42; }
+  .barra-movil__btn--wa:hover, .barra-movil__btn--wa:focus-visible { background: #11662f; }
   .barra-movil__btn--tel { background: #cfe0d6; color: var(--verde-osc); }
   .barra-movil__btn--tel:hover, .barra-movil__btn--tel:focus-visible { background: #b9d1c3; color: var(--verde-osc); }
   .barra-movil__btn--email { background: var(--ambar); }
