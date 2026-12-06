@@ -154,8 +154,12 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 - Hostinger VPS · Ubuntu 24.04 · HestiaCP 1.10.6 · Nginx · IP `2.24.57.116`.
 - DNS: dominio registrado en **IONOS** (servidores de nombres de IONOS); `@` y `www` → `2.24.57.116`. MX y SPF del correo también en IONOS.
 - SSL: Let's Encrypt para `gestoresgranada.com` y `www` (renovación automática de HestiaCP). `www` → sin `www` con 301 (`nginx.conf_redirect`).
-- URLs sin `.html`: `nginx.ssl.conf_sin_html` (añadido por el administrador) sirve `/pagina` con `pagina.html`. **Pendiente:** 301 de `/pagina.html` → `/pagina` (debe comprobar `$request_uri`, no `$uri`, para no entrar en bucle con la regla anterior).
-- **Pendiente del administrador:** redirecciones de la web Joomla (`/es/fiscal`, `/es/laboral`, `/es/`, `/index.php` → 301; resto de `/es/*` → 410), `/index.html` → `/` y cabeceras de seguridad (HSTS, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy).
+- URLs sin `.html`: `nginx.ssl.conf_sin_html` (añadido por el administrador) sirve `/pagina` con `pagina.html`.
+- `nginx.ssl.conf_redirecciones` (activo desde 2026-12-06; copia de referencia en `/home/abogados/nginx-gestores/`):
+  - `/index.html` → `/` y `/pagina.html` → `/pagina` (301, con `$request_uri` para no entrar en bucle con `sin_html`; conserva la query).
+  - Joomla: `/index.php*`, `/es`, `/es/servicios`, `/es/servicios/juanta-andalucia`, `/es/sobre-nosotros` → `/`; `/es/fiscal` y `/es/laboral` → su página (301); resto de `/es/*` → **410**.
+  - Cabeceras de seguridad: HSTS, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy.
+  - Para cambiarlo: editar la copia de referencia y pedir a root `install -o root -g root -m 644 … && nginx -t && systemctl reload nginx`.
 - SSH: `ssh abogados-vps` (usuario `abogados`, clave ya configurada, sin root ni sudo).
 - Repo en el VPS: `/home/abogados/repositories/gestoresgranada`
 - Web pública: `/home/abogados/web/gestoresgranada.com/public_html`
@@ -194,3 +198,5 @@ for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral
 | 2026-12-03 | Dominio canónico cambiado a `https://gestoresgranada.com` (sin `www`): canonical, OG, JSON-LD, sitemap (lastmod), robots, llms.txt y regla de host de `.htaccess`. DNS pasado a IONOS apuntando al VPS de Hostinger. Pendiente: SSL Let's Encrypt y redirección `www` → sin `www` en HestiaCP/Nginx. |
 | 2026-12-03 | Más espaciado entre párrafos, listas y secciones (CSS `v=1.2`). Home: redacción revisada y sección de localidades reorganizada. Botón de llamada en la cabecera (escritorio, nav visible desde 1001 px) y barra fija inferior en móvil/tablet (≤1000 px) con Llamar, WhatsApp y Email en las 8 páginas. |
 | 2026-12-04 | SSL activo (Let's Encrypt, con `www`), `www` → sin `www`. URLs sin `.html` en canonical, OG, JSON-LD, sitemap, llms.txt, enlaces internos y JS (`main.js?v=1.2`); el servidor ya sirve `/pagina`. Bloque AccountingService unificado en las 8 páginas. |
+| 2026-12-04 | Aviso de cookies: enlace con texto descriptivo (`main.js?v=1.3`). Verde de WhatsApp `#167f3d` y texto blanco en el botón de la cabecera para contraste AA (`style.css?v=1.5`). |
+| 2026-12-06 | Activado en Nginx `nginx.ssl.conf_redirecciones`: 301 de `.html` a URL sin extensión, redirecciones/410 de la web Joomla y cabeceras de seguridad. Verificado sin bucles. |
