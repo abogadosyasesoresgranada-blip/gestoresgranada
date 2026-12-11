@@ -759,3 +759,14 @@ strong { font-weight: 700; }
   .tabla-legal td:first-child { border-top: 0; background: var(--verde-suave); color: var(--verde-osc); font-weight: 700; }
   .tabla-legal td:first-child::before { font-weight: 600; }
 }
+
+/* ===== v13 · Fotos en las tarjetas del blog y en los artículos ===== */
+.post__cab--foto { padding: 0; min-height: 0; aspect-ratio: 16 / 9; overflow: hidden; background: var(--verde-suave); }
+.post__cab--foto img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.post:hover .post__cab--foto img { transform: scale(1.04); }
+.post--destacado .post__cab--foto { flex: 0 0 48%; aspect-ratio: auto; min-height: 300px; }
+@media (max-width: 640px) { .post--destacado .post__cab--foto { flex: none; aspect-ratio: 16 / 9; min-height: 0; } }
+.post__cab:not(.post__cab--foto) { aspect-ratio: 16 / 9; min-height: 0; }
+.post--destacado .post__cab:not(.post__cab--foto) { aspect-ratio: auto; }
+.articulo__foto { display: block; width: 100%; height: auto; margin: 0 0 2.2rem; border-radius: var(--radio-g); box-shadow: var(--sombra-a); }
+@media (prefers-reduced-motion: reduce) { .post__cab--foto img { transition: none; } .post:hover .post__cab--foto img { transform: none; } }
