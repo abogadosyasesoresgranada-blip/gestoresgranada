@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) · GA4 G-LKCRJRYJZS · Consent Mode v2 (modo básico):
+     Google Analytics solo se carga si el visitante acepta las cookies de analítica
+     (art. 22.2 LSSI). Sin consentimiento no se descarga nada de Google. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+  window.cargarGA = function () {
+    if (window.gaCargado) return;
+    window.gaCargado = true;
+    gtag('consent', 'update', {'analytics_storage': 'granted'});
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LKCRJRYJZS';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-LKCRJRYJZS');
+  };
+  try {
+    var c = (localStorage.getItem('cookies_analitica') || '').split('|');
+    if (c[0] === 'si' && Date.now() - Number(c[1]) < 63072000000) window.cargarGA();
+  } catch (e) {}
+</script>
+<title>Libros Registro y Papeles que Debe Llevar un Autónomo</title>
+<meta name="description" content="Qué libros registro de IRPF e IVA tiene que llevar un autónomo según su actividad, cuánto tiempo guardar las facturas y qué cambia con la factura electrónica.">
+<meta name="author" content="Felisa Herrera Talavera">
+<link rel="canonical" href="https://gestoresgranada.com/libros-registro-autonomos">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Nunito/nunito-v26-latin-regular.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Nunito/nunito-v26-latin-700.woff2" crossorigin>
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon-96x96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=1.8">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#0e4239">
+<meta property="og:title" content="Libros Registro y Papeles que Debe Llevar un Autónomo">
+<meta property="og:description" content="Qué libros registro de IRPF e IVA tiene que llevar un autónomo según su actividad, cuánto tiempo guardar las facturas y qué cambia con la factura electrónica.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://gestoresgranada.com/libros-registro-autonomos">
+<meta property="og:site_name" content="Felisa Herrera Talavera · Asesoría de Autónomos en Granada">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://gestoresgranada.com/assets/img/og-felisa-herrera-asesoria-granada.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:alt" content="Felisa Herrera Talavera, asesoría de autónomos en Granada">
+<script type="application/ld+json">
+{
+   "@context" : "https://schema.org",
+   "@graph" : [
+      {
+         "@id" : "https://gestoresgranada.com/libros-registro-autonomos#webpage",
+         "@type" : [
+            "WebPage",
+            "FAQPage"
+         ],
+         "about" : {
+            "@id" : "https://gestoresgranada.com/#asesoria"
+         },
+         "author" : {
+            "@id" : "https://gestoresgranada.com/#felisa"
+         },
+         "breadcrumb" : {
+            "@id" : "https://gestoresgranada.com/libros-registro-autonomos#breadcrumb"
+         },
+         "dateModified" : "2026-12-11",
+         "datePublished" : "2026-12-11",
+         "description" : "Qué libros registro de IRPF e IVA tiene que llevar un autónomo según su actividad, cuánto tiempo guardar las facturas y qué cambia con la factura electrónica.",
+         "inLanguage" : "es",
+         "isPartOf" : {
+            "@id" : "https://gestoresgranada.com/#web"
+         },
+         "mainEntity" : [
+            {
+               "@type" : "Question",
+               "acceptedAnswer" : {
+                  "@type" : "Answer",
+                  "text" : "Depende de la actividad y del régimen. En estimación directa simplificada, una actividad empresarial lleva libros de ventas e ingresos, de compras y gastos y de bienes de inversión; una actividad profesional añade el libro de provisiones de fondos y suplidos. A ellos se suman los libros registro del IVA que correspondan."
+               },
+               "name" : "¿Qué libros registro tiene que llevar un autónomo?"
+            },
+            {
+               "@type" : "Question",
+               "acceptedAnswer" : {
+                  "@type" : "Answer",
+                  "text" : "Deben conservar las facturas numeradas por orden de fechas y agrupadas por trimestres, y llevar un libro de bienes de inversión si deducen amortizaciones. En el régimen simplificado del IVA llevan además un libro registro de facturas recibidas."
+               },
+               "name" : "¿Los autónomos en módulos tienen que llevar libros?"
+            },
+            {
+               "@type" : "Question",
+               "acceptedAnswer" : {
+                  "@type" : "Answer",
+                  "text" : "Como mínimo cuatro años, que es el plazo de prescripción tributaria. El Código de Comercio exige a los empresarios seis años, y las facturas de bienes de inversión se conservan durante el periodo de regularización del IVA y los cuatro años siguientes."
+               },
+               "name" : "¿Cuántos años hay que guardar las facturas?"
+            },
+            {
+               "@type" : "Question",
+               "acceptedAnswer" : {
+                  "@type" : "Answer",
+                  "text" : "No. La Agencia Tributaria ofrece un formato tipo de libros registro que los autónomos pueden utilizar, útil para atender requerimientos, pero ninguna norma lo impone como obligatorio."
+               },
+               "name" : "¿Es obligatorio el formato de libros de la Agencia Tributaria?"
+            }
+         ],
+         "name" : "Libros Registro y Papeles que Debe Llevar un Autónomo",
+         "reviewedBy" : {
+            "@id" : "https://gestoresgranada.com/#felisa"
+         },
+         "url" : "https://gestoresgranada.com/libros-registro-autonomos"
+      },
+      {
+         "@id" : "https://gestoresgranada.com/libros-registro-autonomos#articulo",
+         "@type" : "Article",
+         "author" : {
+            "@id" : "https://gestoresgranada.com/#felisa"
+         },
+         "dateModified" : "2026-12-11",
+         "datePublished" : "2026-12-11",
+         "description" : "Qué libros registro de IRPF e IVA tiene que llevar un autónomo según su actividad, cuánto tiempo guardar las facturas y qué cambia con la factura electrónica.",
+         "headline" : "Qué libros y papeles tiene que llevar un autónomo",
+         "image" : "https://gestoresgranada.com/assets/img/og-felisa-herrera-asesoria-granada.webp",
+         "inLanguage" : "es",
+         "mainEntityOfPage" : {
+            "@id" : "https://gestoresgranada.com/libros-registro-autonomos#webpage"
+         },
+         "publisher" : {
+            "@id" : "https://gestoresgranada.com/#asesoria"
+         }
+      },
+      {
+         "@id" : "https://gestoresgranada.com/libros-registro-autonomos#breadcrumb",
+         "@type" : "BreadcrumbList",
+         "itemListElement" : [
+            {
+               "@type" : "ListItem",
+               "item" : "https://gestoresgranada.com/",
+               "name" : "Inicio",
+               "position" : 1
+            },
+            {
+               "@type" : "ListItem",
+               "item" : "https://gestoresgranada.com/blog",
+               "name" : "Guías para autónomos",
+               "position" : 2
+            },
+            {
+               "@type" : "ListItem",
+               "item" : "https://gestoresgranada.com/libros-registro-autonomos",
+               "name" : "Libros registro del autónomo",
+               "position" : 3
+            }
+         ]
+      }
+   ]
+}
+</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="marca" href="/" aria-label="Felisa Herrera Talavera, inicio">
+      <span class="marca__sello" aria-hidden="true">FH</span>
+      <span class="marca__nombre">Felisa Herrera Talavera<small>Asesoría de autónomos · Granada</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/asesoria-fiscal-granada">Fiscal</a>
+      <a href="/asesoria-contable-granada">Contable</a>
+      <a href="/asesoria-laboral-granada">Laboral</a>
+      <a href="/contacto">Contacto</a>
+      <a class="boton boton--wa" href="https://wa.me/34633166777?text=Hola%20Felisa%2C%20soy%20aut%C3%B3nomo%2Fa%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa." rel="noopener">WhatsApp</a>
+      <a class="boton boton--tel" href="tel:+34633166777" aria-label="Llamar al 633 166 777"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>633 166 777</span></a>
+    </nav>
+    <button class="hamburguesa" id="hamburgerBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="menu-movil" id="mobileMenu" hidden aria-label="Menú móvil">
+    <button class="menu-movil__cerrar" id="closeMenuBtn" aria-label="Cerrar menú">×</button>
+    <a href="/">Inicio</a>
+    <a href="/asesoria-fiscal-granada">Asesoría fiscal</a>
+    <a href="/asesoria-contable-granada">Asesoría contable</a>
+    <a href="/asesoria-laboral-granada">Asesoría laboral</a>
+    <a href="/contacto">Contacto</a>
+    <a class="boton boton--wa" href="https://wa.me/34633166777?text=Hola%20Felisa%2C%20soy%20aut%C3%B3nomo%2Fa%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa." rel="noopener">Escribir por WhatsApp</a>
+    <a class="boton boton--llamar" href="tel:+34633166777"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Llamar al 633 166 777</a>
+  </nav>
+</header>
+<main id="contenido">
+<section class="hero">
+  <div class="contenedor">
+    <p class="migas"><a href="/">Inicio</a> / <a href="/blog">Guías para autónomos</a> / Libros registro del autónomo</p>
+    <h1>Qué libros y papeles tiene que llevar un autónomo</h1>
+    <p class="hero__intro">Un autónomo en estimación directa simplificada tiene que llevar, como mínimo, un libro de ingresos, un libro de gastos y un libro de bienes de inversión, además de los libros registro del IVA que correspondan a su régimen. Las facturas y los libros se conservan al menos cuatro años, y seis si se aplica el Código de Comercio.</p>
+    <p class="hero__nota">Por Felisa Herrera Talavera · Actualizado el 11 de diciembre de 2026</p>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor articulo">
+    <h2>Libros registro del IRPF: depende de tu actividad y de tu régimen</h2>
+    <div class="tabla-legal">
+      <table>
+        <thead><tr><th>Tu caso</th><th>Qué tienes que llevar</th></tr></thead>
+        <tbody>
+          <tr><td>Actividad empresarial en estimación directa simplificada (comercio, hostelería, oficios)</td><td>Libro de ventas e ingresos, libro de compras y gastos y libro de bienes de inversión</td></tr>
+          <tr><td>Actividad profesional en estimación directa</td><td>Libro de ingresos, libro de gastos, libro de bienes de inversión y libro de provisiones de fondos y suplidos</td></tr>
+          <tr><td>Actividad empresarial mercantil en estimación directa normal</td><td>Contabilidad ajustada al Código de Comercio</td></tr>
+          <tr><td>Estimación objetiva (módulos)</td><td>Conservar las facturas numeradas por orden de fechas y agrupadas por trimestres; libro de bienes de inversión si deduces amortizaciones</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Libros registro del IVA</h2>
+    <p>Con carácter general, el Reglamento del IVA obliga a llevar un libro de facturas expedidas, un libro de facturas recibidas, un libro de bienes de inversión y, si las haces, un libro de determinadas operaciones intracomunitarias.</p>
+    <p>Hay excepciones:</p>
+    <ul>
+      <li><strong>Recargo de equivalencia:</strong> los comerciantes minoristas acogidos a este régimen no están obligados a llevar registros contables en relación con el IVA.</li>
+      <li><strong>Régimen simplificado:</strong> llevan un libro registro de facturas recibidas.</li>
+    </ul>
+
+    <h2>¿Hay que usar el formato de libros de la Agencia Tributaria?</h2>
+    <p>No es obligatorio. La Agencia Tributaria pone a disposición de los autónomos un formato tipo de libros registro que se puede utilizar. Tiene una ventaja práctica: sirve para contestar requerimientos y se puede importar en los programas de ayuda de la propia Agencia.</p>
+
+    <h2>Cuánto tiempo hay que guardar facturas y libros</h2>
+    <ul>
+      <li><strong>Cuatro años,</strong> que es el plazo de prescripción del derecho de Hacienda a liquidar un impuesto. Mientras no haya transcurrido, te pueden exigir los justificantes.</li>
+      <li><strong>Seis años</strong> exige el Código de Comercio a los empresarios para libros, correspondencia, documentación y justificantes, contados desde el último asiento.</li>
+      <li><strong>Bienes de inversión:</strong> las facturas se conservan durante el periodo de regularización de las cuotas de IVA y los cuatro años siguientes.</li>
+      <li><strong>Hasta diez años</strong> puede comprobar Hacienda las bases o cuotas compensadas y las deducciones pendientes de aplicar.</li>
+    </ul>
+
+    <h2>Dos gastos que siempre generan dudas</h2>
+    <ul>
+      <li><strong>Suministros de la vivienda:</strong> si trabajas en casa y tienes parte de la vivienda afecta a la actividad, puedes deducir el 30 % de la parte de los suministros que corresponde a los metros cuadrados afectos, salvo que se pruebe un porcentaje superior o inferior.</li>
+      <li><strong>Comidas en el ejercicio de la actividad:</strong> son deducibles si se hacen en establecimientos de restauración y hostelería y se pagan por un medio electrónico, con un límite de 26,67 euros diarios en España sin pernoctar y de 53,34 euros si se pernocta.</li>
+    </ul>
+
+    <h2>Lo que viene: factura electrónica y sistemas de facturación</h2>
+    <p>El reglamento de la factura electrónica obligatoria entre empresarios y profesionales ya está aprobado (Real Decreto 238/2026) y su orden de desarrollo entró en vigor el 6 de octubre de 2026. Para la mayoría de los autónomos la obligación empieza veinticuatro meses después de esa fecha.</p>
+    <p>En cuanto a los programas de facturación (Verifactu), la Agencia Tributaria indica en su nota actualizada en diciembre de 2026 que deberán estar adaptados antes del 6 de octubre de 2028.</p>
+    <p class="nota">Esa última fecha procede del Real Decreto-ley 43/2026, de 24 de noviembre, que a 11 de diciembre de 2026 está pendiente de convalidación por el Congreso. Si no se convalidara, volverían las fechas anteriores. Actualizaremos este artículo cuando se resuelva.</p>
+
+    <div class="solo-autonomos">
+      <h2>Si prefieres no llevarlos tú</h2>
+      <p>En el despacho del Zaidín llevamos tus libros registro mes a mes, los cuadramos con el banco y los dejamos listos para cualquier requerimiento. Lo tienes en la página de <a href="/asesoria-contable-granada">asesoría contable para autónomos en Granada</a>. Si quieres saber cuánto te costaría, mira los <a href="/precios-gestoria-autonomos">precios de gestoría</a> o <a href="/contacto">llámanos</a>.</p>
+    </div>
+
+    <h2>Fuentes oficiales consultadas</h2>
+    <ul class="fuentes">
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" rel="noopener">Reglamento del IRPF</a>: artículos 9 y 68.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-10487" rel="noopener">Orden HAC/773/2019</a>, sobre la llevanza de los libros registro en el IRPF.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925" rel="noopener">Reglamento del IVA</a>: artículos 40, 61 y 62.</li>
+      <li><a href="https://sede.agenciatributaria.gob.es/Sede/irpf/Obligaciones.html" rel="noopener">Agencia Tributaria: obligaciones contables y registrales en el IRPF</a>.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" rel="noopener">Ley General Tributaria</a>: artículos 66, 66 bis y 70.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" rel="noopener">Ley del IVA</a>: artículo 165.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" rel="noopener">Ley del IRPF</a>: artículo 30.2.5.ª.</li>
+      <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-7295" rel="noopener">Real Decreto 238/2026</a> (factura electrónica) y <a href="https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html" rel="noopener">nota de la Agencia Tributaria sobre el plazo de adaptación de los sistemas de facturación</a>.</li>
+    </ul>
+    <p class="nota">Este artículo es informativo y refleja la normativa vigente en la fecha de actualización.</p>
+  </div>
+</section>
+
+<section class="seccion seccion--panel faq">
+  <div class="contenedor">
+    <div class="seccion__cabeza"><h2>Preguntas frecuentes sobre los libros del autónomo</h2></div>
+    <details>
+      <summary>¿Qué libros registro tiene que llevar un autónomo?</summary>
+      <div class="faq__cuerpo"><p>Depende de la actividad y del régimen. En estimación directa simplificada, una actividad empresarial lleva libros de ventas e ingresos, de compras y gastos y de bienes de inversión; una actividad profesional añade el libro de provisiones de fondos y suplidos. A ellos se suman los libros registro del IVA que correspondan.</p></div>
+    </details>
+    <details>
+      <summary>¿Los autónomos en módulos tienen que llevar libros?</summary>
+      <div class="faq__cuerpo"><p>Deben conservar las facturas numeradas por orden de fechas y agrupadas por trimestres, y llevar un libro de bienes de inversión si deducen amortizaciones. En el régimen simplificado del IVA llevan además un libro registro de facturas recibidas.</p></div>
+    </details>
+    <details>
+      <summary>¿Cuántos años hay que guardar las facturas?</summary>
+      <div class="faq__cuerpo"><p>Como mínimo cuatro años, que es el plazo de prescripción tributaria. El Código de Comercio exige a los empresarios seis años, y las facturas de bienes de inversión se conservan durante el periodo de regularización del IVA y los cuatro años siguientes.</p></div>
+    </details>
+    <details>
+      <summary>¿Es obligatorio el formato de libros de la Agencia Tributaria?</summary>
+      <div class="faq__cuerpo"><p>No. La Agencia Tributaria ofrece un formato tipo de libros registro que los autónomos pueden utilizar, útil para atender requerimientos, pero ninguna norma lo impone como obligatorio.</p></div>
+    </details>
+  </div>
+</section>
+
+<section class="seccion cta-final">
+  <div class="contenedor">
+    <h2>¿Tus libros están al día?</h2>
+    <p class="texto">Si llevas meses sin ordenar facturas, cuéntamelo. Te digo qué haría falta para ponerlo al día y cuánto costaría.</p>
+    <div class="botonera">
+      <a class="boton boton--wa" href="https://wa.me/34633166777?text=Hola%20Felisa%2C%20soy%20aut%C3%B3nomo%2Fa%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa." rel="noopener">Escribir por WhatsApp</a>
+      <a class="boton boton--borde" href="tel:+34633166777">Llamar al 633 166 777</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__rejilla">
+      <div>
+        <h3>Felisa Herrera Talavera</h3>
+        <address>
+          Calle Torre de Machuca, 4, Bajo 1<br>18007 Granada (Zaidín)<br>
+          <a href="tel:+34633166777">633 166 777</a><br>
+          <a href="mailto:felisahtalavera@gmail.com">felisahtalavera@gmail.com</a>
+        </address>
+      </div>
+      <div>
+        <h3>Servicios</h3>
+        <ul>
+          <li><a href="/asesoria-fiscal-granada">Asesoría fiscal</a></li>
+          <li><a href="/asesoria-contable-granada">Asesoría contable</a></li>
+          <li><a href="/asesoria-laboral-granada">Asesoría laboral</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Asesoría</h3>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/contacto">Contacto y cómo llegar</a></li>
+          <li><a href="/precios-gestoria-autonomos">Precios</a></li>
+          <li><a href="/blog">Guías para autónomos</a></li>
+          <li><a href="https://wa.me/34633166777?text=Hola%20Felisa%2C%20soy%20aut%C3%B3nomo%2Fa%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa." rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <span>© 2026 Felisa Herrera Talavera. Asesoría fiscal, contable y laboral para autónomos en Granada.</span>
+      <ul>
+        <li><a href="/aviso-legal">Aviso legal</a></li>
+        <li><a href="/politica-privacidad">Privacidad</a></li>
+        <li><a href="/politica-cookies">Cookies</a></li>
+        <li><button type="button" class="pie__cookies" data-cookies-config>Configurar cookies</button></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<a class="wa-flotante" href="https://wa.me/34633166777?text=Hola%20Felisa%2C%20soy%20aut%C3%B3nomo%2Fa%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa." rel="noopener" aria-label="Escribir por WhatsApp a Felisa" title="WhatsApp: 633 166 777"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 16 16" fill="currentColor"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+<nav class="barra-movil" aria-label="Contacto rápido">
+  <a class="barra-movil__btn barra-movil__btn--tel" href="tel:+34633166777" aria-label="Llamar al 633 166 777"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Llamar</span></a>
+  <a class="barra-movil__btn barra-movil__btn--wa" href="https://wa.me/34633166777?text=Hola%20Felisa%2C%20soy%20aut%C3%B3nomo%2Fa%20y%20quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa." rel="noopener" aria-label="Escribir por WhatsApp"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 16 16" fill="currentColor"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg><span>WhatsApp</span></a>
+  <a class="barra-movil__btn barra-movil__btn--email" href="/contacto#formulario" aria-label="Email: escribir un mensaje con el formulario de contacto"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span>Email</span></a>
+</nav>
+<script defer src="/assets/js/main.js?v=1.4"></script>
+</body>
+</html>

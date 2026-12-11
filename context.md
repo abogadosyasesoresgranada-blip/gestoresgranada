@@ -202,3 +202,36 @@ for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral
 | 2026-12-04 | Aviso de cookies: enlace con texto descriptivo (`main.js?v=1.3`). Verde de WhatsApp `#167f3d` y texto blanco en el botón de la cabecera para contraste AA (`style.css?v=1.5`). |
 | 2026-12-06 | Activado en Nginx `nginx.ssl.conf_redirecciones`: 301 de `.html` a URL sin extensión, redirecciones/410 de la web Joomla y cabeceras de seguridad. Verificado sin bucles. |
 | 2026-12-11 | Botón flotante de WhatsApp (esquina inferior derecha; en ≤1000 px, encima de la barra inferior). Formulario de contacto en portada y contacto (`assets/php/contacto.php`, envío por Gmail SMTP). Política de privacidad: menciona el formulario y Gmail como proveedor de correo. `style.css?v=1.6`, `main.js?v=1.4`. |
+
+---
+
+## 11. Páginas añadidas el 2026-12-11 (guías, artículos y servicios)
+
+Además de las 8 páginas originales hay 11 páginas nuevas en la raíz (sin subcarpetas: `/blog` es `blog.html`; **no crear una carpeta `blog/`**, chocaría con esa URL en Nginx):
+
+| Archivo | Tipo | Contenido |
+|---|---|---|
+| `blog.html` | índice | Guías para autónomos (enlaza todas las guías y artículos) |
+| `alta-autonomos-granada.html` | guía | Alta: modelo 036, RETA, tarifa plana |
+| `baja-autonomos-granada.html` | guía | Baja en Hacienda y Seguridad Social |
+| `cuota-autonomos-tarifa-plana.html` | guía | Tramos 2026, tarifa plana, Cuota Cero |
+| `libros-registro-autonomos.html` | artículo | Libros IRPF/IVA, conservación, factura electrónica |
+| `sistema-red-alta-baja-trabajadores.html` | artículo | Altas y bajas de trabajadores, cotización |
+| `despido-trabajador-autonomo.html` | artículo | Tipos de despido, forma, indemnizaciones |
+| `cambiar-de-gestoria-granada.html` | artículo | Traspaso de asesoría |
+| `declaracion-renta-granada.html` | servicio | Renta de autónomos y particulares |
+| `gestoria-online-autonomos.html` | servicio | Online, solo Granada y provincia |
+| `precios-gestoria-autonomos.html` | servicio | Tarifas (ver abajo) |
+
+- Comparten cabecera, pie, GA4 y CSS con el resto. Su JSON-LD es más ligero: `WebPage`/`FAQPage`, `Article` (artículos) y `BreadcrumbList`, con referencias por `@id` a `#asesoria`, `#felisa` y `#web`.
+- **Un cambio de cabecera/pie/versión de CSS hay que replicarlo ahora en las 19 páginas.**
+- **Regla de contenido de guías y artículos:** cada dato legal sale de una fuente oficial (BOE, AEAT, Seguridad Social, Junta de Andalucía) enlazada en «Fuentes oficiales consultadas», con fecha de actualización visible. No añadir cifras ni plazos sin fuente.
+- **Datos con caducidad que hay que revisar:**
+  - Tabla de tramos y tipos del RETA: es la de 2026; no había tabla de 2027 publicada a 2026-12-11.
+  - Tarifa plana: los 80 € constan en la guía de Importass; ninguna norma fijaba el importe de 2026.
+  - Cuota Cero (Junta de Andalucía): plazo de la convocatoria 2024-2026 cerrado el 2026-09-30; sin nueva convocatoria localizada (comprobado en la web de la Junta el 2026-12-11). Las páginas ya no la ofrecen como trámite disponible; si se publica una nueva, volver a añadirla.
+  - RDL 43/2026 (Verifactu a octubre de 2028, pago fraccionado al 19 % desde 2027, etc.): pendiente de convalidación a 2026-12-11.
+  - Fechas de la campaña de Renta 2026 (en 2027) y Calendario del contribuyente 2027: sin publicar.
+  - Plazo de baja en la Seguridad Social: 6 días naturales desde el 2026-08-01 (RD 643/2026).
+- **Precios:** desde esta fecha la web publica tarifas (60 €/80 € al mes más IVA, suplemento laboral 25 €/15 €, Renta 50 €). Sustituye al criterio anterior de «sin cifras publicadas» del §7. Confirmadas como reales por el titular el 2026-12-11; solo se cambian cuando él lo indique.
+- «Gestoría administrativa» no se usa como reclamo: Felisa no es gestora administrativa colegiada. Tampoco se añaden palabras clave de relleno. El schema solo identifica a Felisa (nombre, teléfono, web), sin `sameAs` ni `parentOrganization` hacia ningún despacho de abogados.
