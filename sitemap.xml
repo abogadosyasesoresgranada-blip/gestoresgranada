@@ -1,83 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gestoresgranada.com/</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://gestoresgranada.com/asesoria-fiscal-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://gestoresgranada.com/asesoria-contable-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://gestoresgranada.com/asesoria-laboral-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://gestoresgranada.com/contacto</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://gestoresgranada.com/declaracion-renta-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/declaracion-renta-granada.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/gestoria-online-autonomos</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/gestoria-online-autonomos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/precios-gestoria-autonomos</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/precios-gestoria-autonomos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/alta-autonomos-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/alta-autonomos-granada.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/baja-autonomos-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/baja-autonomos-granada.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/cuota-autonomos-tarifa-plana</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/cuota-autonomos-tarifa-plana.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/blog</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.60</priority>
   </url>
   <url>
     <loc>https://gestoresgranada.com/libros-registro-autonomos</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.60</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/libros-registro-autonomos.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/sistema-red-alta-baja-trabajadores</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.60</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/sistema-red-alta-baja-trabajadores.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/despido-trabajador-autonomo</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.60</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/despido-trabajador-autonomo.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://gestoresgranada.com/cambiar-de-gestoria-granada</loc>
-    <lastmod>2026-12-11T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-11T21:00:00+00:00</lastmod>
     <priority>0.60</priority>
+    <image:image>
+      <image:loc>https://gestoresgranada.com/assets/img/blog/cambiar-de-gestoria-granada.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
