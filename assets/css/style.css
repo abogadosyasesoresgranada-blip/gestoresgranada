@@ -629,3 +629,67 @@ strong { font-weight: 700; }
 .guias .servicio h3 { font-size: 1.12rem; }
 .guias .servicio p { font-size: 0.97rem; line-height: 1.6; color: #44534d; margin-bottom: 1rem; }
 .guias + .seccion__cabeza, .seccion__cabeza--sep { margin-top: 3.2rem; }
+
+/* ===== v8 · Blog: rejilla de artículos ===== */
+.blog { padding-top: 3.2rem; }
+.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+.post {
+  --tono: var(--verde); --tono2: #2a8a76;
+  position: relative; display: flex; flex-direction: column; overflow: hidden;
+  background: var(--blanco); border: 1px solid var(--linea); border-radius: var(--radio-g);
+  box-shadow: var(--sombra-m); transition: transform .18s ease, box-shadow .18s ease;
+}
+.post:hover { transform: translateY(-4px); box-shadow: var(--sombra-a); }
+.post--t { --tono: #96690f; --tono2: #c9952b; }
+.post--p { --tono: #0e4239; --tono2: #175c4f; }
+.post--s { --tono: #2f4f66; --tono2: #4d7896; }
+.post__cab {
+  display: flex; align-items: center; justify-content: center; min-height: 132px; color: #fff;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255,255,255,.22) 0 46px, transparent 47px),
+    radial-gradient(circle at 12% 95%, rgba(255,255,255,.12) 0 70px, transparent 71px),
+    linear-gradient(135deg, var(--tono), var(--tono2));
+}
+.post__cab svg { transition: transform .25s ease; }
+.post:hover .post__cab svg { transform: scale(1.1); }
+.post__cuerpo { display: flex; flex-direction: column; flex: 1; padding: 1.3rem 1.4rem 1.4rem; }
+.post__cat {
+  align-self: flex-start; margin: 0 0 .7rem; padding: .22rem .7rem; border-radius: 999px;
+  font-size: .74rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--tono); background: color-mix(in srgb, var(--tono) 11%, #fff);
+}
+.post__titulo { font-size: 1.16rem; line-height: 1.32; margin: 0 0 .55rem; }
+.post__titulo a { color: var(--verde-osc); text-decoration: none; }
+.post__titulo a::after { content: ""; position: absolute; inset: 0; }
+.post:hover .post__titulo a { text-decoration: underline; text-underline-offset: 3px; }
+.post__texto { font-size: .97rem; line-height: 1.6; color: #44534d; margin: 0 0 1rem; }
+.post__meta { margin: auto 0 .7rem; padding-top: .8rem; border-top: 1px solid var(--linea); font-size: .84rem; color: var(--gris); }
+.post__leer { font-weight: 700; color: var(--tono); }
+.post--destacado { grid-column: 1 / -1; flex-direction: row; }
+.post--destacado .post__cab { flex: 0 0 38%; min-height: 250px; }
+.post--destacado .post__cab svg { width: 96px; height: 96px; }
+.post--destacado .post__cuerpo { justify-content: center; padding: 2rem 2.2rem; }
+.post--destacado .post__titulo { font-size: 1.65rem; line-height: 1.22; }
+.post--destacado .post__texto { font-size: 1.06rem; }
+.post--destacado .post__meta { margin-top: 0; }
+@media (max-width: 920px) { .posts { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .posts { grid-template-columns: 1fr; }
+  .post--destacado { flex-direction: column; }
+  .post--destacado .post__cab { flex: none; min-height: 150px; }
+  .post--destacado .post__cab svg { width: 64px; height: 64px; }
+  .post--destacado .post__cuerpo { padding: 1.3rem 1.4rem 1.4rem; }
+  .post--destacado .post__titulo { font-size: 1.3rem; }
+}
+@media (prefers-reduced-motion: reduce) { .post, .post__cab svg { transition: none; } .post:hover, .post:hover .post__cab svg { transform: none; } }
+
+/* ===== v8 · «Blog» destacado en el menú ===== */
+.nav a.nav__blog {
+  display: inline-flex; align-items: center; gap: .4rem; padding: .34rem .85rem; border-radius: 999px;
+  background: #f4d58d; color: var(--verde-osc); font-weight: 700; transition: background .15s ease, transform .15s ease;
+}
+.nav a.nav__blog::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--ambar); }
+.nav a.nav__blog:hover { background: #ffe6a8; color: var(--verde-osc); transform: translateY(-1px); }
+.nav a.nav__blog[aria-current="page"] { background: var(--blanco); color: var(--verde-osc); }
+.menu-movil a.nav__blog { color: #f4d58d; font-weight: 700; }
+.menu-movil a.nav__blog::after { content: "Artículos y guías"; display: block; font-size: .85rem; font-weight: 400; color: #d9e4de; }
