@@ -724,3 +724,13 @@ strong { font-weight: 700; }
 .precio-home__cifras strong { color: #2f4f66; }
 .precio-home .boton { background: #f4d58d; color: #1f3445; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22); }
 .precio-home .boton:hover { background: #ffe6a8; }
+
+/* ===== v10 · Bloques y cabeceras centrados en las secciones ===== */
+.seccion > .contenedor > .seccion__cabeza { margin-inline: auto; text-align: center; max-width: 68ch; }
+.seccion > .contenedor > .seccion__cabeza h2::before { margin-inline: auto; }
+.seccion > .contenedor > .texto { margin-inline: auto; max-width: 74ch; }
+.seccion > .contenedor > .solo-autonomos { margin-inline: auto; max-width: 82ch; }
+.seccion > .contenedor > .solo-autonomos > h2 { text-align: center; }
+.seccion > .contenedor > .hechos { margin-inline: auto; max-width: 82ch; text-align: center; }
+.seccion > .contenedor > .mas-servicios { text-align: center; }
+.faq > .contenedor > details, .faq > .contenedor > p { max-width: 860px; margin-inline: auto; }
