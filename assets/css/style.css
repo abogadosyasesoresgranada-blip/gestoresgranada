@@ -693,3 +693,34 @@ strong { font-weight: 700; }
 .nav a.nav__blog[aria-current="page"] { background: var(--blanco); color: var(--verde-osc); }
 .menu-movil a.nav__blog { color: #f4d58d; font-weight: 700; }
 .menu-movil a.nav__blog::after { content: "Artículos y guías"; display: block; font-size: .85rem; font-weight: 400; color: #d9e4de; }
+
+/* ===== v9 · Resumen de precios en la portada ===== */
+.precio-home {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1.3rem 2.2rem;
+  margin-top: 2.4rem; padding: 1.8rem 2rem; background: var(--blanco);
+  border: 1px solid var(--linea); border-left: 6px solid var(--ambar);
+  border-radius: var(--radio-g); box-shadow: var(--sombra-m);
+}
+.precio-home__texto { grid-column: 1 / -1; }
+.precio-home h3 { color: var(--verde-osc); font-size: 1.3rem; margin: 0 0 .4rem; }
+.precio-home__texto p { margin: 0; color: #44534d; font-size: .99rem; line-height: 1.6; }
+.precio-home__cifras { display: flex; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.precio-home__cifras li {
+  display: flex; flex-direction: column; min-width: 10.5rem; padding: .9rem 1.1rem;
+  background: var(--verde-suave); border-radius: var(--radio); text-align: center;
+}
+.precio-home__cifras span { font-size: .8rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--gris); }
+.precio-home__cifras strong { font-size: 1.7rem; line-height: 1.25; color: var(--verde-osc); }
+.precio-home__cifras small { font-size: .84rem; color: var(--gris); }
+.precio-home .boton { white-space: nowrap; }
+@media (max-width: 1000px) { .precio-home { grid-template-columns: 1fr; } .precio-home .boton { justify-self: start; } }
+@media (max-width: 520px) { .precio-home { padding: 1.4rem 1.2rem; } .precio-home__cifras { flex-direction: column; } }
+/* v9 · el resumen de precios va en azul para distinguirlo del verde */
+.precio-home { background: linear-gradient(135deg, #2f4f66, #4d7896); border-color: #2f4f66; border-left-color: #f4d58d; }
+.precio-home h3 { color: #fff; }
+.precio-home__texto p { color: #dbe7ef; }
+.precio-home__cifras li { background: #fff; }
+.precio-home__cifras span, .precio-home__cifras small { color: #4a6375; }
+.precio-home__cifras strong { color: #2f4f66; }
+.precio-home .boton { background: #f4d58d; color: #1f3445; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22); }
+.precio-home .boton:hover { background: #ffe6a8; }
