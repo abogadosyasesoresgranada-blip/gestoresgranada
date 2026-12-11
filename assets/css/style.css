@@ -734,3 +734,28 @@ strong { font-weight: 700; }
 .seccion > .contenedor > .hechos { margin-inline: auto; max-width: 82ch; text-align: center; }
 .seccion > .contenedor > .mas-servicios { text-align: center; }
 .faq > .contenedor > details, .faq > .contenedor > p { max-width: 860px; margin-inline: auto; }
+
+/* ===== v11 · Ilustraciones de las tarjetas del blog ===== */
+.post__cab { color: var(--tono); min-height: 150px; padding: .6rem; }
+.post__cab .post__ilus { width: 100%; max-width: 250px; height: auto; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .18)); }
+.post--destacado .post__cab .post__ilus { width: 100%; max-width: 360px; height: auto; }
+@media (max-width: 640px) { .post--destacado .post__cab .post__ilus { width: 100%; max-width: 250px; height: auto; } }
+
+/* ===== v12 · Tablas apiladas en móvil (sin desplazamiento lateral) ===== */
+@media (max-width: 720px) {
+  .tabla-legal, .articulo .tabla-legal { overflow: visible; background: none; box-shadow: none; border-radius: 0; }
+  .tabla-legal table, .articulo .tabla-legal table { min-width: 0; width: 100%; font-size: 0.97rem; }
+  .tabla-legal thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tabla-legal table, .tabla-legal tbody, .tabla-legal tr, .tabla-legal td { display: block; }
+  .tabla-legal tr {
+    margin-bottom: 0.9rem; background: var(--blanco); border: 1px solid var(--linea);
+    border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden;
+  }
+  .tabla-legal td { border: 0; border-top: 1px solid var(--linea); padding: 0.6rem 0.9rem; overflow-wrap: anywhere; }
+  .tabla-legal td[data-label]::before {
+    content: attr(data-label); display: block; margin-bottom: 0.1rem;
+    font-size: 0.74rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--gris);
+  }
+  .tabla-legal td:first-child { border-top: 0; background: var(--verde-suave); color: var(--verde-osc); font-weight: 700; }
+  .tabla-legal td:first-child::before { font-weight: 600; }
+}
