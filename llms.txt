@@ -47,7 +47,7 @@ Este archivo resume información verificada del sitio gestoresgranada.com para f
 - [Gestoría online para autónomos](https://gestoresgranada.com/gestoria-online-autonomos): atención a distancia en Granada y su provincia.
 - [Precios de gestoría para autónomos](https://gestoresgranada.com/precios-gestoria-autonomos): tarifas de la cuota mensual cerrada.
 
-**Guías para autónomos** (con fuentes oficiales y fecha de actualización)
+**Blog para autónomos** (con fuentes oficiales y fecha de actualización)
 
 - [Índice de guías](https://gestoresgranada.com/blog)
 - [Alta de autónomos en Granada](https://gestoresgranada.com/alta-autonomos-granada): modelo 036, alta en el RETA, plazos y tarifa plana.
