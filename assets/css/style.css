@@ -770,3 +770,4 @@ strong { font-weight: 700; }
 .post--destacado .post__cab:not(.post__cab--foto) { aspect-ratio: auto; }
 .articulo__foto { display: block; width: 100%; height: auto; margin: 0 0 2.2rem; border-radius: var(--radio-g); box-shadow: var(--sombra-a); }
 @media (prefers-reduced-motion: reduce) { .post__cab--foto img { transition: none; } .post:hover .post__cab--foto img { transform: none; } }
+.contenedor > .articulo__foto { max-width: 820px; margin-inline: auto; }
