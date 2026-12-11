@@ -123,7 +123,7 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 ## 7. Estilo de contenido
 
 - Español de España, tono cercano, **primera persona de Felisa** ("Qué llevo por ti", "Conóceme en persona") combinada con "nosotros" en algunas FAQ.
-- Muy concreto: modelos de la AEAT (036/037, 303, 390, 130, 131, 111, 115, 190, 180, 347, 349, 100), RETA, Tarifa Plana, Cuota Cero Junta de Andalucía, Verifactu, Sistema RED/Siltra, Contrat@, DEHú.
+- Muy concreto: modelos de la AEAT (036, 303, 390, 130, 131, 111, 115, 190, 180, 347, 349, 100), RETA, Tarifa Plana, Cuota Cero Junta de Andalucía, Verifactu, Sistema RED/Siltra, Contrat@, DEHú.
 - Énfasis local: Zaidín, PTS, Avenida de Dílar, Palacio de Deportes, metro (Hípica, Andrés Segovia, Palacio de Deportes), municipios del área (Armilla, La Zubia, Ogíjares, Churriana de la Vega, Huétor Vega).
 - Precio: "cuota mensual cerrada", sin cifras publicadas.
 - No mencionar ni enlazar al antiguo despacho de abogados (para no mezclar señales).
