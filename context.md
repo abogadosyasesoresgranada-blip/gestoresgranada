@@ -164,6 +164,7 @@ Todas comparten el mismo esqueleto, **copiado a mano en cada archivo** (no hay i
 - Repo en el VPS: `/home/abogados/repositories/gestoresgranada`
 - Web pública: `/home/abogados/web/gestoresgranada.com/public_html`
 - Copias de seguridad: `/home/abogados/deploy/backups-gestores/<fecha>` (**no borrar nunca**).
+- Formulario de contacto (portada y contacto): `assets/php/contacto.php` (PHP 8.5-FPM, usuario `abogados`) envía por SMTP de Gmail (`smtp.gmail.com:465`) con la cuenta `felisahtalavera@gmail.com` y una contraseña de aplicación («Web gestoresgranada»). La contraseña está **solo** en `/home/abogados/web/gestoresgranada.com/private/contacto-config.php` (permisos 600, fuera de `public_html` y del repo; el despliegue no la toca). Si falla el envío, el PHP lo registra con `error_log` (paso SMTP) sin guardar el contenido. Límite: 5 envíos/hora por IP. Para anularla: myaccount.google.com/apppasswords.
 - El mismo VPS aloja **abogadosyasesoresgranada.es** (`deploy-abogados`, repo `pagina-web`). **No tocarlo** al trabajar en este proyecto.
 
 ### Despliegue: `ssh abogados-vps "deploy-gestores"`
@@ -200,3 +201,4 @@ for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral
 | 2026-12-04 | SSL activo (Let's Encrypt, con `www`), `www` → sin `www`. URLs sin `.html` en canonical, OG, JSON-LD, sitemap, llms.txt, enlaces internos y JS (`main.js?v=1.2`); el servidor ya sirve `/pagina`. Bloque AccountingService unificado en las 8 páginas. |
 | 2026-12-04 | Aviso de cookies: enlace con texto descriptivo (`main.js?v=1.3`). Verde de WhatsApp `#167f3d` y texto blanco en el botón de la cabecera para contraste AA (`style.css?v=1.5`). |
 | 2026-12-06 | Activado en Nginx `nginx.ssl.conf_redirecciones`: 301 de `.html` a URL sin extensión, redirecciones/410 de la web Joomla y cabeceras de seguridad. Verificado sin bucles. |
+| 2026-12-11 | Botón flotante de WhatsApp (esquina inferior derecha; en ≤1000 px, encima de la barra inferior). Formulario de contacto en portada y contacto (`assets/php/contacto.php`, envío por Gmail SMTP). Política de privacidad: menciona el formulario y Gmail como proveedor de correo. `style.css?v=1.6`, `main.js?v=1.4`. |

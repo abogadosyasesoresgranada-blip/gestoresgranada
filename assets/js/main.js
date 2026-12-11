@@ -95,4 +95,30 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll("[data-cookies-config]").forEach(function (b) {
     b.addEventListener("click", mostrarAviso);
   });
+
+  /* 4) Formulario de contacto: envío sin recargar la página.
+        Sin fetch/FormData, el formulario se envía de la forma normal y el PHP
+        responde con una página mínima. */
+  if (window.fetch && window.FormData) {
+    document.querySelectorAll("form.formulario-contacto").forEach(function (f) {
+      var estado = f.querySelector(".fc-estado");
+      var boton = f.querySelector('button[type="submit"]');
+      var fallo = "No se ha podido enviar el mensaje. Llámame o escríbeme por WhatsApp al 633 166 777.";
+      f.addEventListener("submit", function (e) {
+        e.preventDefault();
+        boton.disabled = true;
+        estado.className = "fc-estado";
+        estado.textContent = "Enviando…";
+        fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d.ok === true, mensaje: d.mensaje }; }); })
+          .then(function (r) {
+            estado.textContent = r.mensaje || (r.ok ? "Mensaje enviado." : fallo);
+            estado.className = "fc-estado " + (r.ok ? "fc-ok" : "fc-error");
+            if (r.ok) f.reset();
+          })
+          .catch(function () { estado.textContent = fallo; estado.className = "fc-estado fc-error"; })
+          .then(function () { boton.disabled = false; });
+      });
+    });
+  }
 });
