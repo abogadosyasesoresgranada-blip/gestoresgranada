@@ -205,6 +205,7 @@ for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral
 | 2026-12-15 | Textos en voz del cliente en la portada y en 8 landings (fiscal, contable, laboral, Renta, online, precios, cambiar de gestoría y alta): entradas desde el problema del autónomo, bloques «¿Te suena?» y «cinco preguntas antes de comparar precios», FAQ de precio con las cifras publicadas. Nuevo H1 de la portada. Retiradas las promesas de representación (CMAC, comparecer ante la Inspección, «representación directa» ante la AEAT): Felisa es graduada social no colegiada; se mantiene la reclamación ante el TEAR. Fichas de la portada en rejilla (`style.css?v=2.6` en las 19 páginas). Sitemap: `lastmod` de las 9 páginas. |
 | 2026-12-15 | Fiscal, contable y laboral unificadas en primera persona de Felisa («yo» en vez de «nosotros»), también en las preguntas de las FAQ (HTML y JSON-LD). |
 | 2026-12-15 | Primera persona de Felisa también en la portada y en las otras 12 páginas (no en las legales). Portada: nueva meta descripción orientada a captar contactos, secciones «Lo que seguramente ya has probado» y «Lo que cambia cuando lo tienes bajo control», tarjetas de servicios en voz del cliente («Lo que dejas de llevar tú») y fichas de modelos (303, 130…) movidas a esa sección. |
+| 2026-12-15 | Precios: página reescrita para captar llamadas (cabecera con la cifra, «Lo que tienes por 80 € al mes», «Lo que cuesta un descuido», «Cómo empezar», dos FAQ nuevas, meta descripción nueva) y tabla rotulada como tarifas propias de Felisa. Las cifras no cambian. |
 
 ---
 
