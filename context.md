@@ -208,6 +208,8 @@ for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral
 | 2026-12-15 | Precios: página reescrita para captar llamadas (cabecera con la cifra, «Lo que tienes por 80 € al mes», «Lo que cuesta un descuido», «Cómo empezar», dos FAQ nuevas, meta descripción nueva) y tabla rotulada como tarifas propias de Felisa. Las cifras no cambian. |
 | 2026-12-15 | Precios: añadido «sin permanencia» (cabecera, lista de lo incluido y FAQ nueva en HTML y JSON-LD). Confirmado por el titular: no hay permanencia. |
 | 2026-12-15 | «Sin permanencia» también en la portada (cabecera, bloque de precio y FAQ del precio) y en Cambiar de gestoría (frenos y traspaso). |
+| 2026-12-15 | Guías del blog (alta, baja, cuotas, libros, Sistema RED, despido): segundo párrafo de entrada en voz del cliente, botones en la cabecera y bloque final con precio y «sin permanencia». |
+| 2026-12-15 | URL de precios cambiada a `/precios-gestoria-autonomos-granada-zaidin` (sin tilde). El archivo antiguo `precios-gestoria-autonomos.html` queda como página puente (canonical + meta refresh, noindex) hasta que root instale en Nginx el 301 añadido a la copia de referencia `nginx.ssl.conf_redirecciones`; después se puede borrar. |
 
 ---
 
@@ -227,7 +229,7 @@ Además de las 8 páginas originales hay 11 páginas nuevas en la raíz (sin sub
 | `cambiar-de-gestoria-granada.html` | artículo | Traspaso de asesoría |
 | `declaracion-renta-granada.html` | servicio | Renta de autónomos y particulares |
 | `gestoria-online-autonomos.html` | servicio | Online, solo Granada y provincia |
-| `precios-gestoria-autonomos.html` | servicio | Tarifas (ver abajo) |
+| `precios-gestoria-autonomos-granada-zaidin.html` | servicio | Tarifas (ver abajo) |
 
 - Comparten cabecera, pie, GA4 y CSS con el resto. Su JSON-LD es más ligero: `WebPage`/`FAQPage`, `Article` (artículos) y `BreadcrumbList`, con referencias por `@id` a `#asesoria`, `#felisa` y `#web`.
 - **Un cambio de cabecera/pie/versión de CSS hay que replicarlo ahora en las 19 páginas.**
@@ -240,7 +242,7 @@ Además de las 8 páginas originales hay 11 páginas nuevas en la raíz (sin sub
   - Fechas de la campaña de Renta 2026 (en 2027) y Calendario del contribuyente 2027: sin publicar.
   - Plazo de baja en la Seguridad Social: 6 días naturales desde el 2026-08-01 (RD 643/2026).
 - **Precios:** desde esta fecha la web publica tarifas (80 € al mes hasta 15 facturas y 90 € de 16 a 50, más IVA; suplemento laboral 25 € por trabajador hasta 5; Renta desde 50 €; altas y bajas de autónomo 25 €; tabla actualizada por el titular el 2026-12-11). Sustituye al criterio anterior de «sin cifras publicadas» del §7. Confirmadas como reales por el titular el 2026-12-11; solo se cambian cuando él lo indique.
-- **Precios en la portada:** `index.html` lleva un resumen (`.precio-home`) con solo dos cifras («Desde 80 €» y «25 €» por trabajador) y enlace a la página de precios; la tabla completa vive solo en `precios-gestoria-autonomos.html`.  La meta descripción de la portada también dice «desde 80 €/mes + IVA». Si cambian las tarifas, actualizar los tres sitios.
+- **Precios en la portada:** `index.html` lleva un resumen (`.precio-home`) con solo dos cifras («Desde 80 €» y «25 €» por trabajador) y enlace a la página de precios; la tabla completa vive solo en `precios-gestoria-autonomos-granada-zaidin.html`.  La meta descripción de la portada también dice «desde 80 €/mes + IVA». Si cambian las tarifas, actualizar los tres sitios.
 - **Enlazado interno del blog:** cada artículo termina con un bloque «Sigue leyendo» (`.relacionados`) con tres artículos relacionados elegidos por tema. Lo genera el script de páginas a partir de una lista de relacionados; al crear un artículo nuevo, añadirlo a esa lista y enlazarlo desde al menos dos artículos.
 - **Tablas:** en móvil (≤720 px) las tablas `.tabla-legal` se apilan como fichas; cada `<td>` necesita `data-label="<texto de su cabecera>"`. Al añadir una tabla o una columna, poner ese atributo a mano.
 - **Imágenes del blog:** las fotos están en `assets/img/blog/<slug>.webp` (1672×941, aportadas por el titular el 2026-12-11; los 10 artículos tienen foto) y se usan en la tarjeta de `blog.html`, en la cabecera del artículo (`.articulo__foto`), en `og:image` y en el schema `Article`. Si se añade un artículo sin foto, la tarjeta usa una ilustración SVG en línea (`post__ilus`).
