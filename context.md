@@ -203,6 +203,7 @@ for u in / /asesoria-fiscal-granada /asesoria-contable-granada /asesoria-laboral
 | 2026-12-06 | Activado en Nginx `nginx.ssl.conf_redirecciones`: 301 de `.html` a URL sin extensión, redirecciones/410 de la web Joomla y cabeceras de seguridad. Verificado sin bucles. |
 | 2026-12-11 | Botón flotante de WhatsApp (esquina inferior derecha; en ≤1000 px, encima de la barra inferior). Formulario de contacto en portada y contacto (`assets/php/contacto.php`, envío por Gmail SMTP). Política de privacidad: menciona el formulario y Gmail como proveedor de correo. `style.css?v=1.6`, `main.js?v=1.4`. |
 | 2026-12-15 | Textos en voz del cliente en la portada y en 8 landings (fiscal, contable, laboral, Renta, online, precios, cambiar de gestoría y alta): entradas desde el problema del autónomo, bloques «¿Te suena?» y «cinco preguntas antes de comparar precios», FAQ de precio con las cifras publicadas. Nuevo H1 de la portada. Retiradas las promesas de representación (CMAC, comparecer ante la Inspección, «representación directa» ante la AEAT): Felisa es graduada social no colegiada; se mantiene la reclamación ante el TEAR. Fichas de la portada en rejilla (`style.css?v=2.6` en las 19 páginas). Sitemap: `lastmod` de las 9 páginas. |
+| 2026-12-15 | Fiscal, contable y laboral unificadas en primera persona de Felisa («yo» en vez de «nosotros»), también en las preguntas de las FAQ (HTML y JSON-LD). |
 
 ---
 
