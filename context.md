@@ -260,3 +260,4 @@ Además de las 8 páginas originales hay 11 páginas nuevas en la raíz (sin sub
 - Fiscal: retirada la «solución homologada» de Verifactu (el art. 13 del RD 1007/2023 exige declaración responsable del fabricante, no homologación) y añadido el plazo del 6 de octubre de 2028 según la AEAT. **Revisar cuando el Congreso vote el RDL 43/2026** (también en libros registro).
 - `style.css?v=2.7` en las 19 páginas. Corregido el título de la tabla de precios en móvil.
 - Laboral (FAQ de la Inspección, HTML y JSON-LD): «Reviso el requerimiento» en lugar de «Reviso el libro de visitas o requerimiento», porque ese libro ya no es obligatorio.
+- **2026-12-16 — Portada:** a petición del titular, quitadas las cinco fichas de la cabecera («Antes», «Yo», «WhatsApp», «Cartas», «Desde 80 €») y la sección «Lo que seguramente ya has probado». Publicado el 2026-12-16 con el visto bueno del titular.
