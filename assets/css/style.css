@@ -776,3 +776,41 @@ strong { font-weight: 700; }
 .relacionados { background: var(--verde-suave); border-block: 1px solid var(--linea); }
 .relacionados .post__titulo { font-size: 1.08rem; }
 .relacionados .post__leer { margin-top: auto; padding-top: .8rem; }
+
+/* ===== v15 · Resumen, índice plegable en móvil y frase manuscrita ===== */
+@font-face {
+  font-family: "Caveat"; font-style: normal; font-weight: 600; font-display: swap;
+  src: url("/assets/fonts/Caveat/caveat-v23-latin-600.woff2") format("woff2");
+}
+.esencial { background: var(--blanco); border: 1px solid var(--linea); border-top: 4px solid var(--ambar); border-radius: 6px 6px var(--radio) var(--radio); box-shadow: var(--sombra-m); padding: 1.3rem 1.5rem 1.2rem; margin-bottom: 1.8rem; }
+.articulo .esencial__titulo { font-weight: 700; font-size: 1.12rem; line-height: 1.4; color: var(--verde-osc); margin-bottom: 0.8rem; }
+.articulo .esencial ul { margin-bottom: 0; }
+.articulo .esencial li:last-child { margin-bottom: 0; }
+
+.indice { background: var(--verde-suave); border: 1px solid var(--linea); border-radius: var(--radio); padding: 1.2rem 1.4rem 1.3rem; margin-bottom: 1.8rem; }
+.indice summary { list-style: none; font-weight: 700; color: var(--verde-osc); }
+.indice summary::-webkit-details-marker { display: none; }
+.indice ol { list-style: none; counter-reset: ind; margin: 0.9rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 0.7rem; }
+.articulo .indice li { counter-increment: ind; margin: 0; line-height: 1.4; }
+.indice a { display: flex; gap: 0.7rem; align-items: baseline; height: 100%; padding: 0.7rem 0.9rem; background: var(--blanco); border: 1px solid var(--linea); border-radius: 8px; font-size: 0.97rem; text-decoration: none; }
+.indice a::before { content: counter(ind); flex: none; font-weight: 700; color: var(--ambar); }
+.indice a:hover { border-color: var(--verde); }
+@media (min-width: 720.02px) {
+  .indice summary { cursor: default; pointer-events: none; }
+  .indice__num { display: none; }
+}
+@media (max-width: 720px) {
+  .indice { padding: 0.2rem 1.1rem; }
+  .indice summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 52px; cursor: pointer; }
+  .indice__num { font-weight: 400; color: var(--gris); }
+  .indice summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: -5px 4px 0 0; border: solid var(--verde); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .indice details[open] summary::after { transform: rotate(-135deg); margin-top: 5px; }
+  .indice ol { grid-template-columns: 1fr; margin: 0.3rem 0 1rem; }
+}
+
+.nota-mano { max-width: 820px; background: #fdf6e3; border: 1px solid #e6d5a8; border-left: 6px solid #bfa15f; border-radius: 12px; box-shadow: var(--sombra); padding: 1.4rem 1.7rem 1.2rem; margin: 0 auto 2.4rem; }
+main .nota-mano .nota-mano__frase { font-family: "Caveat", "Segoe Print", cursive; font-weight: 600; font-size: 1.95rem; line-height: 1.25; color: var(--verde-osc); text-wrap: pretty; margin-bottom: 0.75rem; }
+main .nota-mano .nota-mano__firma { font-size: 0.95rem; line-height: 1.5; color: var(--gris); margin-bottom: 0; }
+main .nota-mano .nota-mano__frase:last-child { margin-bottom: 0.2rem; }
+@media (max-width: 720px) { .nota-mano { padding: 1.1rem 1.1rem 1rem; } main .nota-mano .nota-mano__frase { font-size: 1.65rem; } }
+@media (max-width: 720px) { .tabla-legal caption { display: block; width: 100%; } }

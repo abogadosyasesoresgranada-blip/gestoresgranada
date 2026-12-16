@@ -248,3 +248,15 @@ Además de las 8 páginas originales hay 11 páginas nuevas en la raíz (sin sub
 - **Imágenes del blog:** las fotos están en `assets/img/blog/<slug>.webp` (1672×941, aportadas por el titular el 2026-12-11; los 10 artículos tienen foto) y se usan en la tarjeta de `blog.html`, en la cabecera del artículo (`.articulo__foto`), en `og:image` y en el schema `Article`. Si se añade un artículo sin foto, la tarjeta usa una ilustración SVG en línea (`post__ilus`).
 - **Blog:** las 10 páginas nuevas se presentan como artículos del blog (`/blog`, enlazado en el menú principal y el móvil de todas las páginas); su miga es Inicio / Blog / página. Las 10 llevan schema `Article`. El índice es una rejilla de tarjetas `.post` (bloque v8 del CSS) y el enlace «Blog» del menú va destacado con la clase `nav__blog`.
 - «Gestoría administrativa» no se usa como reclamo: Felisa no es gestora administrativa colegiada. Tampoco se añaden palabras clave de relleno. El schema solo identifica a Felisa (nombre, teléfono, web), sin `sameAs` ni `parentOrganization` hacia ningún despacho de abogados.
+
+---
+
+## 12. Resumen, índice y frase manuscrita (publicado el 2026-12-16 con el visto bueno del titular)
+
+- **Frase manuscrita** (`.nota-mano`, crema `#fdf6e3` con borde dorado a petición del titular, letra Caveat local en `assets/fonts/Caveat/`): una por página, con la materia dentro, en voz de Felisa y firmada por ella. Está en 14 páginas: portada (en «Quién está detrás», con una frase que ya existía), fiscal, contable, laboral y los 10 artículos.
+- **Índice** (`.indice`, plegado en móvil ≤720 px y abierto en ordenador; script en línea): en todas salvo portada, Renta y Gestoría online. Si se cambia un `<h2>` o se añade un apartado, actualizar el índice y su número de apartados.
+- **«Lo esencial en 30 segundos»** (`.esencial`): en las 7 guías. Repite datos del texto: si cambia un dato, cambiarlo en los dos sitios.
+- Párrafos largos divididos sin cambiar el texto (también en las FAQ visibles; el JSON-LD queda igual).
+- Fiscal: retirada la «solución homologada» de Verifactu (el art. 13 del RD 1007/2023 exige declaración responsable del fabricante, no homologación) y añadido el plazo del 6 de octubre de 2028 según la AEAT. **Revisar cuando el Congreso vote el RDL 43/2026** (también en libros registro).
+- `style.css?v=2.7` en las 19 páginas. Corregido el título de la tabla de precios en móvil.
+- Laboral (FAQ de la Inspección, HTML y JSON-LD): «Reviso el requerimiento» en lugar de «Reviso el libro de visitas o requerimiento», porque ese libro ya no es obligatorio.
