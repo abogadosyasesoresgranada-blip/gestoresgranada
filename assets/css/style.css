@@ -429,7 +429,7 @@ strong { font-weight: 700; }
 .formulario-caja { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; align-items: start; }
 .formulario-texto p { margin-bottom: 1.2em; }
 .formulario-urgente { background: #fbf4e6; border-left: 3px solid var(--ambar); border-radius: 8px; padding: 0.8rem 1rem; }
-.formulario-urgente a { color: var(--ambar); font-weight: 700; white-space: nowrap; }
+.formulario-urgente a { color: #7a540b; font-weight: 700; white-space: nowrap; }
 .formulario-contacto {
   display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.1rem;
   background: var(--verde-suave); border: 1px solid var(--linea); border-radius: var(--radio); padding: 1.75rem;
@@ -814,3 +814,4 @@ main .nota-mano .nota-mano__firma { font-size: 0.95rem; line-height: 1.5; color:
 main .nota-mano .nota-mano__frase:last-child { margin-bottom: 0.2rem; }
 @media (max-width: 720px) { .nota-mano { padding: 1.1rem 1.1rem 1rem; } main .nota-mano .nota-mano__frase { font-size: 1.65rem; } }
 @media (max-width: 720px) { .tabla-legal caption { display: block; width: 100%; } }
+.post--t .post__cat { color: #7a540b; } /* contraste AA sobre el fondo crema de la etiqueta */

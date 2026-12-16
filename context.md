@@ -258,6 +258,7 @@ Además de las 8 páginas originales hay 11 páginas nuevas en la raíz (sin sub
 - **«Lo esencial en 30 segundos»** (`.esencial`): en las 7 guías. Repite datos del texto: si cambia un dato, cambiarlo en los dos sitios.
 - Párrafos largos divididos sin cambiar el texto (también en las FAQ visibles; el JSON-LD queda igual).
 - Fiscal: retirada la «solución homologada» de Verifactu (el art. 13 del RD 1007/2023 exige declaración responsable del fabricante, no homologación) y añadido el plazo del 6 de octubre de 2028 según la AEAT. **Revisar cuando el Congreso vote el RDL 43/2026** (también en libros registro).
-- `style.css?v=2.7` en las 19 páginas. Corregido el título de la tabla de precios en móvil.
+- `style.css?v=2.8` en las 19 páginas. Corregido el título de la tabla de precios en móvil.
 - Laboral (FAQ de la Inspección, HTML y JSON-LD): «Reviso el requerimiento» en lugar de «Reviso el libro de visitas o requerimiento», porque ese libro ya no es obligatorio.
 - **2026-12-16 — Portada:** a petición del titular, quitadas las cinco fichas de la cabecera («Antes», «Yo», «WhatsApp», «Cartas», «Desde 80 €») y la sección «Lo que seguramente ya has probado». Publicado el 2026-12-16 con el visto bueno del titular.
+- **2026-12-16 — Contraste:** el teléfono del aviso de plazo urgente (`.formulario-urgente a`, portada y contacto) pasa de `--ambar` (4,44:1 sobre crema) a `#7a540b` (6,19:1), y también la etiqueta «Con trabajadores» de las tarjetas del blog (`.post--t .post__cat`, de 4,20 a 5,86:1). `--ambar` como texto solo cumple AA sobre blanco, no sobre crema ni verde suave. `style.css?v=2.8`. Publicado el 2026-12-17 con el visto bueno del titular.
