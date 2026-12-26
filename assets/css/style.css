@@ -140,6 +140,11 @@ strong { font-weight: 700; }
 .boton--borde { background: var(--blanco); color: var(--verde); border-color: var(--verde); }
 .boton--borde:hover { background: var(--verde-suave); }
 .botonera { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.4rem 0 0.5rem; }
+.botonera__tel { align-self: center; padding: 0.6rem 0.2rem; color: var(--tinta); font-size: 0.98rem; text-decoration: underline; text-underline-offset: 3px; }
+.botonera__tel:hover { color: var(--verde); }
+.cta-final .botonera__tel, .cta-final .botonera__tel:hover { color: var(--blanco); }
+.botonera__nota { margin: 0.2rem 0 0; color: var(--gris); font-size: 0.95rem; }
+.cta-final .botonera__nota { color: var(--blanco); }
 
 /* ---------- Hero ---------- */
 .hero { padding: 3.2rem 0 2.6rem; background: var(--blanco); border-bottom: 1px solid var(--linea); }
