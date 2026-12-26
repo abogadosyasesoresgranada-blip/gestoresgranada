@@ -143,7 +143,7 @@ strong { font-weight: 700; }
 .botonera__tel { align-self: center; padding: 0.6rem 0.2rem; color: var(--tinta); font-size: 0.98rem; text-decoration: underline; text-underline-offset: 3px; }
 .botonera__tel:hover { color: var(--verde); }
 .cta-final .botonera__tel, .cta-final .botonera__tel:hover { color: var(--blanco); }
-.botonera__nota { margin: 0.2rem 0 0; color: var(--gris); font-size: 0.95rem; }
+.botonera__nota { margin: 0.2rem 0 0.8rem; color: var(--gris); font-size: 0.95rem; }
 .cta-final .botonera__nota { color: var(--blanco); }
 
 /* ---------- Hero ---------- */
