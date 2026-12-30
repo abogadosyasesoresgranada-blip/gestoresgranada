@@ -820,3 +820,8 @@ main .nota-mano .nota-mano__frase:last-child { margin-bottom: 0.2rem; }
 @media (max-width: 720px) { .nota-mano { padding: 1.1rem 1.1rem 1rem; } main .nota-mano .nota-mano__frase { font-size: 1.65rem; } }
 @media (max-width: 720px) { .tabla-legal caption { display: block; width: 100%; } }
 .post--t .post__cat { color: #7a540b; } /* contraste AA sobre el fondo crema de la etiqueta */
+
+/* Sello de asociación en «Quién está detrás» */
+.sello { display: flex; align-items: center; gap: 1.1rem; margin: 1.4rem 0; }
+.quien .sello img { width: 104px; height: 104px; flex: none; border-radius: 8px; border: 0; box-shadow: none; }
+.sello p { margin: 0; max-width: 34ch; }
